@@ -428,6 +428,24 @@
         <a href="https://www.patreon.com/c/ahsctimeline"
             style="color: #e06b9a; text-decoration: none; font-weight: 600;">♥ Patreon</a>
     </div>
+
+    <!-- Clevertree Chat: fullscreen FAB (#snesology); extension side panel preferred when installed -->
+    <link rel="stylesheet" href="https://clevertree.chat/fronts/room/tokens.css">
+    <link rel="stylesheet" href="https://clevertree.chat/fronts/room/themes/index.css">
+    <link rel="stylesheet" href="https://clevertree.chat/fronts/room/clevertree-room.css">
+    <script src="https://clevertree.chat/fronts/room/context-tags.js"></script>
+    <script src="https://clevertree.chat/fronts/room/channel-route.js"></script>
+    <script src="https://clevertree.chat/fronts/room/clevertree-room.js"></script>
+    <script src="https://clevertree.chat/fronts/room/chat-launcher.js"></script>
+    <script>
+      ClevertreeChatLauncher.mountButton(null, {
+        channel: "#snesology",
+        title: "SNESology",
+        apiBase: "https://api.clevertree.chat",
+        dock: "fullscreen"
+      });
+    </script>
+
 </body>
 
 </html>
